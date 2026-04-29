@@ -1,0 +1,20 @@
+<view class="container">
+  <view class="panel chat-panel shell-fade-in">
+    <view class="hero">
+      <view class="hero-badge">RAG CONSULTATION</view>
+      <view class="title">羊病专家问诊</view>
+      <view class="sub">当前用户：{{usernameText}}</view>
+    </view>
+
+    <scroll-view class="chat-box" scroll-y scroll-with-animation>
+      <view wx:for="{{messages}}" wx:key="index" class="msg {{item.bubbleClass}}">
+        {{item.content}}
+      </view>
+    </scroll-view>
+
+    <view class="composer">
+      <input class="input" value="{{input}}" bindinput="onInput" placeholder="请输入症状，如：发热、流涎、口腔溃疡" />
+      <button class="btn-primary send" loading="{{loading}}" bindtap="send">发送</button>
+    </view>
+  </view>
+</view>

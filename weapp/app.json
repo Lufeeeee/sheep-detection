@@ -1,0 +1,34 @@
+{
+  "pages": [
+    "pages/login/index",
+    "pages/detect/index",
+    "pages/chat/index"
+  ],
+  "window": {
+    "navigationBarTitleText": "羊面部表情异常检测",
+    "navigationBarBackgroundColor": "#050816",
+    "navigationBarTextStyle": "white",
+    "backgroundColor": "#050816",
+    "backgroundColorTop": "#050816",
+    "backgroundColorBottom": "#050816",
+    "backgroundTextStyle": "light"
+  },
+  "tabBar": {
+    "color": "#7082a9",
+    "selectedColor": "#5eead4",
+    "backgroundColor": "#070d1d",
+    "borderStyle": "black",
+    "list": [
+      {
+        "pagePath": "pages/detect/index",
+        "text": "识别"
+      },
+      {
+        "pagePath": "pages/chat/index",
+        "text": "问诊"
+      }
+    ]
+  },
+  "style": "v2",
+  "sitemapLocation": "sitemap.json"
+}

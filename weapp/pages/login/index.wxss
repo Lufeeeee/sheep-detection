@@ -1,0 +1,19 @@
+.skeleton {
+  border-radius: 26rpx;
+  border: 1px solid rgba(122, 162, 255, 0.22);
+  background: linear-gradient(165deg, rgba(16, 27, 53, 0.92), rgba(8, 15, 34, 0.95));
+  box-shadow: 0 24rpx 56rpx rgba(3, 7, 20, 0.48);
+  padding: 26rpx;
+}
+
+.sk-title,
+.sk-sub,
+.sk-btn {
+  border-radius: 12rpx;
+  background: rgba(61, 83, 122, 0.25);
+  margin-bottom: 14rpx;
+}
+
+.sk-title { height: 52rpx; width: 52%; }
+.sk-sub { height: 34rpx; width: 76%; }
+.sk-btn { height: 88rpx; width: 100%; margin-top: 20rpx; }

@@ -1,0 +1,75 @@
+/* =============================================================================
+   全局样式入口 - 引入 Tailwind CSS 三层指令
+   ============================================================================= */
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --bg-base: #070b16;
+  --bg-panel: #0f172a;
+  --text-main: #e2e8f0;
+  --text-dim: #94a3b8;
+}
+
+/* 全局基础样式 */
+body {
+  font-family: 'Noto Sans SC', system-ui, sans-serif;
+  background:
+    radial-gradient(circle at 15% 0%, rgba(16, 185, 129, 0.16), transparent 35%),
+    radial-gradient(circle at 85% 30%, rgba(59, 130, 246, 0.14), transparent 32%),
+    radial-gradient(circle at 45% 100%, rgba(139, 92, 246, 0.1), transparent 28%),
+    var(--bg-base);
+  color: var(--text-main);
+  min-height: 100vh;
+}
+
+.app-shell {
+  background: linear-gradient(180deg, rgba(2, 6, 23, 0.66) 0%, rgba(2, 6, 23, 0.9) 100%);
+}
+
+.grid-overlay {
+  background-image:
+    linear-gradient(rgba(148, 163, 184, 0.06) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(148, 163, 184, 0.06) 1px, transparent 1px);
+  background-size: 26px 26px;
+  mask-image: radial-gradient(circle at center, black 45%, transparent 100%);
+}
+
+/* 自定义滚动条（深色主题） */
+::-webkit-scrollbar {
+  width: 7px;
+  height: 7px;
+}
+::-webkit-scrollbar-track {
+  background: #131b31;
+}
+::-webkit-scrollbar-thumb {
+  background: #3b4a6b;
+  border-radius: 999px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #22c55e;
+}
+
+/* 聊天气泡动画 */
+@keyframes fadeSlideIn {
+  from {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.chat-bubble-enter {
+  animation: fadeSlideIn 0.3s ease-out;
+}
+
+/* 上传区域拖拽高亮 */
+.drag-over {
+  border-color: #22c55e !important;
+  background-color: rgba(34, 197, 94, 0.08) !important;
+}

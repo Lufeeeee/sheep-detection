@@ -1,0 +1,20 @@
+<view class="container">
+  <view wx:if="{{!pageReady}}" class="skeleton shell-fade-in">
+    <view class="sk-title sk-shimmer"></view>
+    <view class="sk-sub sk-shimmer"></view>
+    <view class="sk-btn sk-shimmer"></view>
+  </view>
+
+  <view wx:else class="panel shell-fade-in">
+    <view class="hero">
+      <view class="hero-badge">SHEEP HEALTH · MINI</view>
+      <view class="title">欢迎登录</view>
+      <view class="sub">登录后即可使用表情识别与专家问诊</view>
+    </view>
+
+    <view class="sub {{statusClass}}">{{statusText}}</view>
+    <view wx:if="{{errorMsg}}" class="error">{{errorMsg}}</view>
+
+    <button class="btn-primary" loading="{{loading}}" bindtap="handleLogin">微信登录并进入系统</button>
+  </view>
+</view>

@@ -1,0 +1,22 @@
+# 后端 Python 依赖包
+# 安装命令: pip install -r requirements.txt
+
+fastapi==0.111.0
+uvicorn[standard]==0.30.1
+python-multipart==0.0.9    # 支持文件上传 (UploadFile)
+pydantic==2.7.1
+aiofiles==23.2.1
+requests==2.32.3
+
+# ============================================================
+# [🔌 模型接入预留依赖] 接入真实模型时按需取消注释安装
+# ============================================================
+# torch==2.3.0              # PyTorch 深度学习框架
+# torchvision==0.18.0       # PyTorch 图像处理
+# onnxruntime==1.18.0       # ONNX 模型推理运行时（轻量部署）
+# Pillow==10.3.0            # 图像读取与预处理
+# numpy==1.26.4             # 数值计算
+# opencv-python==4.9.0.80   # OpenCV 图像处理
+# openai==1.30.1            # OpenAI LLM API 客户端
+# langchain==0.2.5          # LangChain LLM 编排框架
+# chromadb==0.5.0           # 向量数据库（用于 RAG 检索）

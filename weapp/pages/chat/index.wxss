@@ -1,0 +1,58 @@
+.chat-panel {
+  display: flex;
+  flex-direction: column;
+  min-height: calc(100vh - 84rpx);
+}
+
+.chat-box {
+  flex: 1;
+  margin-top: 12rpx;
+  min-height: 540rpx;
+  max-height: 65vh;
+  background: rgba(7, 13, 29, 0.92);
+  border: 1px solid rgba(97, 122, 176, 0.45);
+  border-radius: 16rpx;
+  padding: 16rpx;
+}
+
+.msg {
+  margin-bottom: 12rpx;
+  padding: 12rpx 16rpx;
+  border-radius: 12rpx;
+  font-size: 25rpx;
+  line-height: 1.6;
+}
+
+.bot {
+  background: rgba(32, 48, 79, 0.8);
+  color: #e7efff;
+}
+
+.user {
+  margin-left: 54rpx;
+  background: linear-gradient(120deg, rgba(44, 118, 244, 0.35), rgba(34, 197, 188, 0.28));
+  color: #d9f8ff;
+}
+
+.msg-enter {
+  animation: bubbleIn 260ms ease-out;
+}
+
+@keyframes bubbleIn {
+  0% {
+    opacity: 0;
+    transform: translateY(8rpx) scale(0.98);
+  }
+  100% {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+}
+
+.composer {
+  margin-top: 14rpx;
+}
+
+.send {
+  margin-top: 12rpx;
+}

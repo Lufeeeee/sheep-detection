@@ -1,0 +1,27 @@
+<view class="container">
+  <view class="panel">
+    <view class="hero">
+      <view class="hero-badge">VISION MODULE</view>
+      <view class="title">羊面部表情识别</view>
+      <view class="sub">当前用户：{{usernameText}}</view>
+    </view>
+
+    <view class="ops">
+      <button class="btn-secondary" bindtap="chooseImage">拍照 / 选图</button>
+      <button class="btn-primary" loading="{{detecting}}" disabled="{{!imagePath}}" bindtap="runDetect">开始识别</button>
+    </view>
+
+    <image wx:if="{{imagePath}}" class="preview" src="{{imagePath}}" mode="aspectFill" />
+
+    <view wx:if="{{result}}" class="result-card">
+      <view class="block-title">识别结果</view>
+      <view class="row"><text class="k">预测类别</text><text class="v">{{result.prediction}}</text></view>
+      <view class="row"><text class="k">置信度</text><text class="v">{{resultConfidenceText}}</text></view>
+      <view class="row"><text class="k">推理模式</text><text class="v">{{resultModeText}}</text></view>
+    </view>
+
+    <view wx:if="{{errorMsg}}" class="error">{{errorMsg}}</view>
+
+    <button class="btn-secondary" bindtap="toChat">去专家问诊</button>
+  </view>
+</view>

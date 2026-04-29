@@ -1,0 +1,37 @@
+.ops {
+  margin-top: 6rpx;
+}
+
+.preview {
+  margin-top: 18rpx;
+  width: 100%;
+  height: 390rpx;
+  border-radius: 16rpx;
+  background: rgba(7, 13, 29, 0.85);
+  border: 1px solid rgba(94, 116, 165, 0.45);
+}
+
+.result-card {
+  margin-top: 16rpx;
+  padding: 16rpx;
+  border-radius: 14rpx;
+  border: 1px solid rgba(94, 234, 212, 0.35);
+  background: linear-gradient(155deg, rgba(24, 54, 76, 0.56), rgba(10, 23, 44, 0.7));
+}
+
+.row {
+  display: flex;
+  justify-content: space-between;
+  margin-top: 8rpx;
+}
+
+.k {
+  color: #9db3db;
+  font-size: 23rpx;
+}
+
+.v {
+  color: #f0f6ff;
+  font-size: 25rpx;
+  font-weight: 600;
+}
